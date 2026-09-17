@@ -1,0 +1,78 @@
+<!doctype html>
+<!--Define el idioma-->
+<html lang="es">
+  <head>
+    <!--Titulo para el navegador y buscadores-->
+    <title>Tarea 12.2</title>
+
+    <!--codificacion-->
+    <meta charset="UTF-8" />
+
+    <!--La pagina se adapta al tamaño de la pantalla-->
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0" />
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Alberto Hernández" />
+
+    <!--Descripción para buscadores-->
+    <meta name="description" content="Formulario, html, ejercicio, tarea 12.2" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TAREA 12.2</h1>
+      <li><a href="index.html">Volver atrás</a></li>
+    </header>
+    
+    <main>
+      <h2>Formulario estructurado</h2>
+      
+      <form action="" name="formulario_estructurado" method="get">
+        <fieldset>
+          <legend>Datos personales</legend>
+          <p>
+              <label for="name">Nombre</label><br>
+              <input type="text" name="nombre" id="name" value="">
+          </p>
+
+          <p>
+              <label for="lastname">Apellidos</label><br>
+              <input type="text" name="apellidos" id="lastname" value="">
+          </p>
+
+          <p>
+              <label for="dni">DNI</label><br>
+              <input type="text" name="número_dni" maxlength="9" size="9" id="dni" value="">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos de conexión</legend>
+          <p>
+              <label for="usuario">Nombre de usuario</label><br>
+              <input type="text" name="nombre_usuario" id="usuario" value="">
+          </p>
+
+          <p>
+              <label for="contraseña">Contraseña</label><br>
+              <input type="password" name="pasword" minlength="8" maxlength="20" size="19" id="contraseña" value="">
+              
+          </p>
+
+          <p>
+              <label for="contraseña_rep">Repite contraseña</label><br>
+              <input type="text" name="pasword_repit" minlength="8" maxlength="20" id="contraseña_rep" value="">
+          </p>
+        </fieldset>
+      
+      
+      </form>
+
+    </main>
+
+    
+
+   
+    
+  </body>
+</html>

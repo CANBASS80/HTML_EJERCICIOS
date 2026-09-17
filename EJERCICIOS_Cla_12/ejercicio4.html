@@ -1,0 +1,99 @@
+<!doctype html>
+<!--Define el idioma-->
+<html lang="es">
+  <head>
+    <!--Titulo para el navegador y buscadores-->
+    <title>Tarea 12.4</title>
+
+    <!--codificacion-->
+    <meta charset="UTF-8" />
+
+    <!--La pagina se adapta al tamaño de la pantalla-->
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0" />
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Alberto Hernández" />
+
+    <!--Descripción para buscadores-->
+    <meta name="description" content="Formulario, html, ejercicio, tarea 12.3" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TAREA 12.4</h1>
+      <li><a href="index.html">Volver atrás</a></li>
+    </header>
+    
+    <main>
+      <h2>Información sobre el producto</h2>
+      
+      <form action="#" name="formulario producto" method="post" enctype="multipart/form-data">
+        <fieldset>
+          <legend>Datos básicos</legend>
+          <p>
+         
+          <label for="name">Nombre</label> <br>
+          <input type="text" name="nombre" value="" id="name" size="50">
+          </p>
+
+          <p>
+            <label for="descripcion">Descripción</label> <br>
+            <textarea name="descripcion" id="descripcion" cols="48" rows="5"></textarea>
+
+          </p>
+
+          <p>
+            <label for="picture">Foto</label>
+            <input type="file" name="foto" value="" id="picture">
+            
+          </p> 
+          <p>
+           
+            <input type="checkbox" name="visitas" value="" id="visits">
+            <label for="visits">Añadir contador de vistas</label>
+          </p>
+          
+        </fieldset>
+
+        <fieldset>
+          <legend>Datos económicos</legend>
+
+          <p>
+            <label for="price">Precio</label>
+            <input type="number" name="precio" value="" size="5" id="price" max="1000"> €
+            
+             
+        
+            <label for="tax">Impuestos</label>
+            <select name="impuestos" id="tax">
+              <option value="">-</option>
+              <option value="4%">4%</option>
+              <option value="7%">7%</option>
+              <option value="16%">16%</option>
+              <option value="25%">25%</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="promo">Promoción</label> <br>
+            <input type="radio" name="promoción" value="" id="promo"> Ninguno <br>
+            <input type="radio" name="promoción" value="" id="promo"> Transporte gratuito <br>
+            <input type="radio" name="promoción" value="" id="promo"> Descuento 5% <br>
+          </p>
+        
+        </fieldset>
+        <br>
+
+        <button>Enviar</button>
+      
+      
+      </form>
+
+    </main>
+
+    
+
+   
+    
+  </body>
+</html>

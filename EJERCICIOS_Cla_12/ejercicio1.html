@@ -1,0 +1,94 @@
+<!doctype html>
+<!--Define el idioma-->
+<html lang="es">
+  <head>
+    <!--Titulo para el navegador y buscadores-->
+    <title>Tarea 12.1</title>
+
+    <!--codificacion-->
+    <meta charset="UTF-8" />
+
+    <!--La pagina se adapta al tamaño de la pantalla-->
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0" />
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Alberto Hernández" />
+
+    <!--Descripción para buscadores-->
+    <meta name="description" content="Formulario, html, ejercicio, tarea 12.1" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TAREA 12.1</h1>
+      <li><a href="index.html">Volver atrás</a></li>
+    </header>
+    
+    <main>
+      <h2>Formulario de registro - Mi web</h2>
+      
+      <form action="" name="registro" method="get">
+      <p>
+        <label for="name">Nombre:</label> <br>
+        <input type="text" id="name" name="Nombre" maxlength="50" value=""> <br>
+      </p>
+      
+      <p>
+       <label for="lastname">Apellido:</label> <br>
+       <input type="text" id="lastname" name="Apellido" maxlength="50" value="">
+      </p>
+
+      <p>
+        Sexo: <br>
+        
+        <input type="radio" name="sexo" id="man" value=""> 
+        <label for="man">Hombre</label> <br>
+        <input type="radio" name="sexo" id="woman" value=""> 
+        <label for="woman">Mujer</label>
+      </p>
+
+      <p>
+        <label for="email">Email: </label> <br>
+        <input type="email" name="correo" id="email" value="" placeholder="micorreo@hotmail.com">
+      </p>
+
+      <p>
+        "Deseo recibir información sobre novedades y ofertas".
+        <input type="checkbox" name="verificación_info" checked>
+      </p>
+
+      <p>
+        "Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre protección de datos".
+        <input type="checkbox" name="condiciones">
+      </p>
+
+      <button>Enviar</button>
+      
+      <p>
+        
+        <label for="ciudades">Ciudad</label>
+        <select name="ciudades" id="ciudades">
+          <option value="">-</option>
+          <option value="Alicante">Alicante</option>
+          <option value="Madrid">Madrid</option>
+          <option value="Sevilla">Sevilla</option>
+          <option value="Valencia">Valencia</option>
+
+        </select>
+      </p>
+      
+      <p>
+        <label for="description">Descripcion</label> <br>
+        <textarea name="descripcion" id="description" rows="3" cols="30"></textarea>
+      </p>
+      
+      </form>
+
+    </main>
+
+    
+
+   
+    
+  </body>
+</html>

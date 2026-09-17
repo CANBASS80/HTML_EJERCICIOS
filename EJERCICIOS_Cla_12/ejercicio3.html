@@ -1,0 +1,94 @@
+<!doctype html>
+<!--Define el idioma-->
+<html lang="es">
+  <head>
+    <!--Titulo para el navegador y buscadores-->
+    <title>Tarea 12.3</title>
+
+    <!--codificacion-->
+    <meta charset="UTF-8" />
+
+    <!--La pagina se adapta al tamaño de la pantalla-->
+    <meta name="viewport" content="widht=device-widht, initial-scale=1.0" />
+
+    <!-- Autor de la página -->
+    <meta name="author" content="Alberto Hernández" />
+
+    <!--Descripción para buscadores-->
+    <meta name="description" content="Formulario, html, ejercicio, tarea 12.3" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TAREA 12.3</h1>
+      <li><a href="index.html">Volver atrás</a></li>
+    </header>
+    
+    <main>
+      <h2>Rellena tu CV</h2>
+      
+      <form action="" name="formulario_estructurado" method="get">
+        <fieldset>
+          <legend>Datos personales</legend>
+          <p>
+            
+            <label for="provincia">Provincia</label> <br>
+            <select name="provincias" id="provincia">
+              <option value="">-selecciona-</option>
+              <option value="">Málaga</option>
+              <option value="">Sevilla</option>
+              <option value="">Córdoba</option>
+              <option value="">Jaén</option>
+              <option value="">Granada</option>
+
+            </select>
+          </p>
+
+          <p>
+            <label for="day">Fecha de nacimiento</label> <br>
+            <input type="number" name="dia" min="1" max="31" id="day" >
+            <label for="mes">de</label>
+            <select name="mes" id="mes">
+                <option value="Enero">Enero</option>
+                <option value="Febrero">Febrero</option>
+                <option value="Marzo">Marzo</option>
+                <option value="Abril">Abril</option>
+                <option value="Mayo">Mayo</option>
+                <option value="Junio">Junio</option>
+            </select>
+            de
+            <input type="number" min="1940" max="2026" size="4" name="año">  
+          </p>
+
+          <p>
+            <label for="otros">Temas de interés</label> <br>
+            <select name="otros" id="otros" multiple size="4">
+              <option value="Administracion datos">Administración de base de datos</option>
+              <option value="Analisis">Analisis y programación</option>
+              <option value="Arquitectura">Arquitectura</option>
+              <option value="Calidad">Calidad</option>
+              <option value="ERP">ERP, CRM, Businnes i</option>
+              <option value="IA">Inteligencia artificial</option>
+              <option value="CS">Ciber seguridad</option>
+
+            </select>
+            
+          </p>
+          
+          
+
+
+          
+        </fieldset>
+      
+      
+      </form>
+
+    </main>
+
+    
+
+   
+    
+  </body>
+</html>
